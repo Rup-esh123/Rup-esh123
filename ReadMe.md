@@ -3,15 +3,12 @@
 # Hi, I'm Rupesh Saha 👋
 
 ### Full Stack Developer | CSE Student | AI Enthusiast
-
-I build modern web applications, explore AI-powered solutions, and enjoy turning ideas into practical products.
-
-<a href="https://rupeshsaha.vercel.app" title="Portfolio"><img src="https://cdn.simpleicons.org/vercel/white" width="34" height="34" alt="Vercel" /></a>
-  
-<a href="mailto:rupeshsaha15@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="34" height="34" alt="Gmail" /></a>
-  
-<a href="https://www.linkedin.com/in/rupeshsaha2007" title="LinkedIn"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" height="34" alt="LinkedIn" /></a>
 </div>
+
+---
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/rupeshsaha2007) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rupeshsaha15@gmail.com) 
 
 ---
 
@@ -89,12 +86,3 @@ I build modern web applications, explore AI-powered solutions, and enjoy turning
 
 <div align="center">
 
-### 🤝 Let's Connect
-
-I'm always happy to connect with fellow developers, exchange ideas, and collaborate on interesting projects.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-rupeshsaha.vercel.app-111111?style=flat-square&logo=vercel&logoColor=white)](https://rupeshsaha.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rupesh%20Saha-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rupeshsaha2007)
-[![Gmail](https://img.shields.io/badge/Gmail-rupeshsaha15%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rupeshsaha15@gmail.com)
-
-</div>

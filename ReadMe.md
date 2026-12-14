@@ -76,18 +76,6 @@ I build modern web applications, explore AI-powered solutions, and enjoy turning
 
 </div>
 
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![Rupesh's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Rup-esh123&theme=merko&hide_border=true)](https://github.com/Rup-esh123)
-
-</div>
-
----
-
 ## 🌟 Top Contributed Repository
 
 <div align="center">

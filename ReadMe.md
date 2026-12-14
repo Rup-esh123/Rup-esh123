@@ -10,8 +10,7 @@
 
 ## About Me
 
-I'm a Computer Science Engineering student passionate about building modern web applications, solving real-world problems, and exploring AI-driven technologies.
-
+I'm a Computer Science Engineering student and Full Stack Developer passionate about engineering impactful digital solutions. I enjoy building modern web applications, solving real-world problems, and exploring AI-driven technologies. Always curious, continuously learning, and driven to turn ideas into meaningful products.
 </div>
 
 ---

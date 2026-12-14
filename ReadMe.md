@@ -17,8 +17,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://rupeshsaha.vercel.app/)
 </div>
 ---
-
-<div align="center">
   
 ## About Me
 
@@ -27,8 +25,6 @@
 -  Exploring Artificial Intelligence, Machine Learning, and Generative AI.
 -  Always learning, experimenting, and improving through hands-on projects.
 -  Open to connecting, collaborating, and exploring software development opportunities.
-
-</div>
 
 ---
 

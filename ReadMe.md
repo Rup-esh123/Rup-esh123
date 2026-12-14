@@ -15,9 +15,9 @@
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rupeshsaha15@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://rupeshsaha.vercel.app/)
 </div>
-  
+<div align="center"> 
 ## About Me
-
+</div>  
 -  Computer Science Engineering student passionate about software development.
 -  Interested in building full-stack applications and scalable digital products.
 -  Exploring Artificial Intelligence, Machine Learning, and Generative AI.

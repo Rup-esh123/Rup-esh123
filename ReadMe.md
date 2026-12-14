@@ -1,7 +1,7 @@
 <div align="center">
-
-<img src="./assets/github-banner.webp" width="100%" alt="Rupesh Saha — Full Stack Developer, CSE Student, AI Enthusiast" />
-
+  <img src="./assets/07821353-1ff3-48a2-9392-a1e0081f7a9f.png"
+       width="100%"
+       alt="Rupesh Saha GitHub Banner" />
 </div>
 
 ---

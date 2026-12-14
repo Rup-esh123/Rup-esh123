@@ -6,10 +6,11 @@
 
 I build modern web applications, explore AI-powered solutions, and enjoy turning ideas into practical products.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://rupeshsaha.vercel.app)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rupeshsaha15@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rupeshsaha2007)
-
+<a href="https://rupeshsaha.vercel.app" title="Portfolio"><img src="https://cdn.simpleicons.org/vercel/white" width="34" height="34" alt="Vercel" /></a>
+  
+<a href="mailto:rupeshsaha15@gmail.com" title="Email"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="34" height="34" alt="Gmail" /></a>
+  
+<a href="https://www.linkedin.com/in/rupeshsaha2007" title="LinkedIn"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="34" height="34" alt="LinkedIn" /></a>
 </div>
 
 ---

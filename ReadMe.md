@@ -7,15 +7,6 @@
 </div>
 
 
-<div align="center">
-  
-## Let's Connect:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rupeshsaha2007)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rupeshsaha15@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://rupeshsaha.vercel.app/)
-</div>
-
 ## About Me
   
 -  Computer Science Engineering student passionate about software development.
@@ -64,4 +55,13 @@
 ## GitHub Statistics
 
 <img height="165" src="https://streak-stats.demolab.com/?user=Rup-esh123&theme=merko&hide_border=true" alt="Rupesh's GitHub streak" />
+</div>
+
+<div align="center">
+  
+## Let's Connect:
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rupeshsaha2007)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rupeshsaha15@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://rupeshsaha.vercel.app/)
 </div>

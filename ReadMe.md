@@ -3,17 +3,23 @@
 # Hi, I'm Rupesh Saha
 
 ### Full Stack Developer | CSE Student | AI Enthusiast
+
 </div>
 
 ---
 
+<div align="center">
+  
 ## Let's Connect:
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rupeshsaha2007)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rupeshsaha15@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://rupeshsaha.vercel.app/)
-
+</div>
 ---
 
+<div align="center">
+  
 ## About Me
 
 -  Computer Science Engineering student passionate about software development.
@@ -22,12 +28,14 @@
 -  Always learning, experimenting, and improving through hands-on projects.
 -  Open to connecting, collaborating, and exploring software development opportunities.
 
+</div>
+
 ---
 
-## Tech Stack
-
 <div align="center">
-
+  
+## Tech Stack
+  
 ### Programming Languages
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -59,9 +67,10 @@
 </div>
 ---
 
+<div align="center">
+  
 ## GitHub Statistics
 
-<div align="center">
 <img height="165" src="https://streak-stats.demolab.com/?user=Rup-esh123&theme=merko&hide_border=true" alt="Rupesh's GitHub streak" />
 </div>
 

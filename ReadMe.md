@@ -16,7 +16,6 @@
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rupeshsaha15@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://rupeshsaha.vercel.app/)
 </div>
----
   
 ## About Me
 
@@ -26,7 +25,6 @@
 -  Always learning, experimenting, and improving through hands-on projects.
 -  Open to connecting, collaborating, and exploring software development opportunities.
 
----
 
 <div align="center">
   

@@ -33,7 +33,7 @@ Tech Stack
 
 ## GitHub Statistics
 
-<img height="165" src="https://streak-stats.demolab.com/?user=Rup-esh123&theme=merko&hide_border=true&cache_seconds=86400" alt="Rupesh's GitHub streak" />
+<img height="165" src="https://streak-stats.demolab.com/?user=Rup-esh123&theme=transparent&hide_border=true&cache_seconds=86400" alt="Rupesh's GitHub streak" />
 
 </div>
 

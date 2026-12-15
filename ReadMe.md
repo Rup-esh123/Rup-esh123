@@ -18,7 +18,7 @@ I'm a Computer Science Engineering student and Full Stack Developer passionate a
 
 <div align="center">
 
-Tech Stack
+## Tech Stack
 
 <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,html,css,react,nextjs,tailwind,vite&theme=dark&perline=12" alt="Programming Languages and Frontend Technologies" />
 
@@ -28,6 +28,7 @@ Tech Stack
 
 </div>
 
+---
 
 <div align="center">
 
@@ -36,8 +37,6 @@ Tech Stack
 <img height="165" src="https://streak-stats.demolab.com/?user=Rup-esh123&theme=transparent&hide_border=true&cache_seconds=86400" alt="Rupesh's GitHub streak" />
 
 </div>
-
----
 
 ---
 
@@ -50,5 +49,3 @@ Tech Stack
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://rupeshsaha.vercel.app/)
 
 </div>
-
----

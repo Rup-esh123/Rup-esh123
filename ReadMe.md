@@ -18,21 +18,15 @@ I'm a Computer Science Engineering student and Full Stack Developer passionate a
 
 <div align="center">
 
-## Tech Stack
+Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,html,css,react,nextjs,tailwind,vite,nodejs,express&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=fastapi,mongodb,postgres,firebase,supabase,docker,git,netlify,vercel,figma&theme=dark" />
-</p>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,html,css,react,nextjs,tailwind,vite&theme=dark&perline=12" alt="Programming Languages and Frontend Technologies" />
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
-</p>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres,firebase,supabase,docker,git,netlify,vercel,figma&theme=dark&perline=12" alt="Backend, Database, Cloud and Design Technologies" />
 
 </div>
-
----
 
 
 <div align="center">

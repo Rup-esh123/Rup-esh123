@@ -45,7 +45,9 @@ Tech Stack
 
 ## Let's Connect
 
-<a href="https://linkedin.com/in/rupeshsaha2007">   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn" />   <br/>   LinkedIn </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="mailto:rupeshsaha15@gmail.com">   <img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Gmail" />   <br/>   Email </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://rupeshsaha.vercel.app/">   <img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="36" height="36" alt="Vercel" />   <br/>   Portfolio </a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rupeshsaha2007)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rupeshsaha15@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://rupeshsaha.vercel.app/)
 
 </div>
 

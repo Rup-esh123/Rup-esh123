@@ -18,17 +18,19 @@ I'm a Computer Science Engineering student and Full Stack Developer passionate a
 
 <div align="center">
 
-## Tech Stack
+##Tech Stack
+
+<div align="center">
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,html,css,react,nextjs,tailwind,vite,nodejs,express,fastapi,mongodb,mysql,postgres,firebase,supabase,docker,git,github,netlify,vercel,figma&theme=dark&perline=13" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,html,css,react,nextjs,tailwind,vite,nodejs,express,fastapi,supabase,mongodb,postgres,firebase,docker,git,netlify,vercel,figma&theme=dark&perline=13" alt="Tech Stack" />
 </a>
 
-<br/>
+<br/><br/>
 
-<img src="https://cdn.simpleicons.org/numpy/013243" height="48" alt="NumPy" />
-<img src="https://cdn.simpleicons.org/pandas/150458" height="48" alt="Pandas" />
-<img src="https://cdn.simpleicons.org/canva/00C4CC" height="48" alt="Canva" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
 
 </div>
 

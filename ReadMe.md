@@ -13,29 +13,24 @@
 I'm a Computer Science Engineering student and Full Stack Developer passionate about engineering impactful digital solutions. I enjoy building modern web applications, solving real-world problems, and exploring AI-driven technologies. Always curious, continuously learning, and driven to turn ideas into meaningful products.
 </div>
 
-
 ---
 
 <div align="center">
 
-##Tech Stack
-
-<div align="center">
+## Tech Stack
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,html,css,react,nextjs,tailwind,vite,nodejs,express,fastapi,supabase,mongodb,postgres,firebase,docker,git,netlify,vercel,figma&theme=dark&perline=13" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,html,css,react,nextjs,tailwind,vite,nodejs,express,fastapi,mongodb,postgres,firebase,supabase,docker,git,netlify,vercel,figma&theme=dark&perline=14" />
 </a>
 
-<br/><br/>
+<br/>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" alt="NumPy" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas" />
+<img src="https://cdn.simpleicons.org/numpy/013243" height="48" alt="NumPy" />
+<img src="https://cdn.simpleicons.org/pandas/150458" height="48" alt="Pandas" />
 
 </div>
 
 ---
-
 
 <div align="center">
 

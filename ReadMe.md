@@ -39,21 +39,14 @@ Tech Stack
 
 ---
 
+---
+
 <div align="center">
 
-Let's Connect
+## Let's Connect
 
-<a href="https://linkedin.com/in/rupeshsaha2007">
-  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="40" height="40" alt="LinkedIn" />
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="mailto:rupeshsaha15@gmail.com">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" width="40" height="40" alt="Email" />
-</a>
-&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://rupeshsaha.vercel.app/">
-  <img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="40" height="40" alt="Portfolio" />
-</a>
+<a href="https://linkedin.com/in/rupeshsaha2007">   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" width="36" height="36" alt="LinkedIn" />   <br/>   LinkedIn </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="mailto:rupeshsaha15@gmail.com">   <img src="https://cdn.simpleicons.org/gmail/EA4335" width="36" height="36" alt="Gmail" />   <br/>   Email </a> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://rupeshsaha.vercel.app/">   <img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="36" height="36" alt="Vercel" />   <br/>   Portfolio </a>
 
 </div>
 
+---

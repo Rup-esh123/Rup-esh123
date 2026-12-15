@@ -20,7 +20,7 @@ I'm a Computer Science Engineering student and Full Stack Developer passionate a
 ## Tech Stack
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,html,css,react,nextjs,tailwind,vite,nodejs,express,fastapi,mongodb,postgres,firebase,supabase,docker,git,netlify,vercel,figma&theme=dark&perline=14" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,html,css,react,nextjs,tailwind,vite,nodejs,express,fastapi,mongodb,postgres,firebase,supabase,docker,git,netlify,vercel,figma&theme=dark&perline=13" />
 </a>
 
 <br/>

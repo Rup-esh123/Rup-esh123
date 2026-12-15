@@ -25,8 +25,11 @@ I'm a Computer Science Engineering student and Full Stack Developer passionate a
 
 <br/>
 
-<img src="https://cdn.simpleicons.org/numpy/013243" height="48" alt="NumPy" />
-<img src="https://cdn.simpleicons.org/pandas/150458" height="48" alt="Pandas" />
+<p align="center">
+  <img src="https://cdn.simpleicons.org/numpy/013243" height="48" alt="NumPy" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/150458" height="48" alt="Pandas" />
+</p>
 
 </div>
 

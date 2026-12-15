@@ -39,12 +39,17 @@ Tech Stack
 
 ---
 
-<div align="center">
+---
+
+---
+
+\<div align="center">
 
 ## Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rupeshsaha2007)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rupeshsaha15@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://rupeshsaha.vercel.app/)
+\<a href="[https://linkedin.com/in/rupeshsaha2007](https://linkedin.com/in/rupeshsaha2007)">   \<img src="[https://cdn.simpleicons.org/linkedin/0A66C2](https://cdn.simpleicons.org/linkedin/0A66C2)" width="40" height="40" alt="LinkedIn" /> \</a> \&nbsp;\&nbsp;\&nbsp;\&nbsp; \<a href="mailto\:rupeshsaha15\@gmail.com">   \<img src="[https://cdn.simpleicons.org/gmail/EA4335](https://cdn.simpleicons.org/gmail/EA4335)" width="40" height="40" alt="Email" /> \</a> \&nbsp;\&nbsp;\&nbsp;\&nbsp; \<a href="[https://rupeshsaha.vercel.app/](https://rupeshsaha.vercel.app/)">   \<img src="[https://cdn.simpleicons.org/vercel/FFFFFF](https://cdn.simpleicons.org/vercel/FFFFFF)" width="40" height="40" alt="Portfolio" /> \</a>
 
-</div>
+\</div>
+
+---
+

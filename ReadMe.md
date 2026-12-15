@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/07821353-1ff3-48a2-9392-a1e0081f7a9f.png"
+  <img src="./assets/33e8b9d5-8d38-4fcb-8bfa-5529446b2c27.png"
        width="100%"
        alt="Rupesh Saha GitHub Banner" />
 </div>

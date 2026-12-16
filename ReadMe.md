@@ -8,9 +8,9 @@
 
 <div align="center">
 
-## About Me
+# About Me
 
-I'm a Computer Science Engineering student and Full Stack Developer passionate about engineering impactful digital solutions. I enjoy building modern web applications, solving real-world problems, and exploring AI-driven technologies. Always curious, continuously learning, and driven to turn ideas into meaningful products.
+## I'm a Computer Science Engineering student and Full Stack Developer passionate about engineering impactful digital solutions. I enjoy building modern web applications, solving real-world problems, and exploring AI-driven technologies. Always curious, continuously learning, and driven to turn ideas into meaningful products.
 </div>
 
 
@@ -18,7 +18,7 @@ I'm a Computer Science Engineering student and Full Stack Developer passionate a
 
 <div align="center">
 
-## Tech Stack
+# Tech Stack
 
 <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,html,css,react,nextjs,tailwind,vite&theme=dark&perline=12" alt="Programming Languages and Frontend Technologies" />
 
@@ -32,7 +32,7 @@ I'm a Computer Science Engineering student and Full Stack Developer passionate a
 
 <div align="center">
 
-## GitHub Statistics
+# GitHub Statistics
 
 <img height="165" src="https://streak-stats.demolab.com/?user=Rup-esh123&theme=transparent&hide_border=true&cache_seconds=86400" alt="Rupesh's GitHub streak" />
 
@@ -42,7 +42,7 @@ I'm a Computer Science Engineering student and Full Stack Developer passionate a
 
 <div align="center">
 
-## Let's Connect
+# Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rupeshsaha2007)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rupeshsaha15@gmail.com)
